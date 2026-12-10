@@ -39,6 +39,11 @@ endif ()
 # actually set up the project
 project(libofx)
 
+# Require C++23 for the library and tools
+set(CMAKE_CXX_STANDARD 23)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
+
 # This is the project version
 set(LIBOFX_MAJOR_VERSION 0)
 set(LIBOFX_MINOR_VERSION 10)
